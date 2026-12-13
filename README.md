@@ -29,3 +29,6 @@ Analyze retail sales transactions to track revenue trends, regional performance,
 ## Run Locally
 1. Clean data: `python python/clean_sales.py`
 2. Start dashboard: `cd dashboard && npm install && npm run dev`
+
+## Demo video Link
+1. -[Watch Project Demo Video](https://drive.google.com/file/d/1ddYJVF_Y2EtgghQuRdmAlxEGrhojr8dy/view?usp=drive_link)
